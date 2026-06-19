@@ -1,0 +1,58 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly ProdTrack, Version=0.0.*, Culture=Инвариантный язык (Инвариантная страна): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=None, flags=None
+Assembly System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Struct ProdTrack.Transaction: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Sealed, BeforeFieldInit
+  :System.ValueType
+  Fields:
+    System.String Date : Public
+    System.String Type : Public
+    System.String ItemName : Public
+    Double Quantity : Public
+    Double UnitPrice : Public
+Class ProdTrack.InventoryEngine: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(System.String): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    AddCategory(String): PrivateScope, Public, HideBySig
+    DeleteCategory(String): PrivateScope, Public, HideBySig
+    AddIncome(String, Double, Double): PrivateScope, Public, HideBySig
+    AddOutcome(String, Double): PrivateScope, Public, HideBySig
+    GetStockInfo(String, Double&, Double&): PrivateScope, Public, HideBySig
+    GetItemHistory(String): PrivateScope, Public, HideBySig
+    GetAllItemNames(): PrivateScope, Public, HideBySig
+Class ProdTrack.HistoryForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(System.String, ProdTrack.InventoryEngine): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class ProdTrack.UpdateGridDelegate: AutoLayout, AnsiClass, Class, Public, Sealed, BeforeFieldInit
+  :System.MulticastDelegate
+    Void .ctor(System.Object, IntPtr): PrivateScope, Public, SpecialName, RTSpecialName
+  Methods:
+    Invoke(): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    BeginInvoke(AsyncCallback, Object): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+    EndInvoke(IAsyncResult): PrivateScope, Public, Final, Virtual, VtableLayoutMask
+Class ProdTrack.InputDialog: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(System.String, System.String, System.String): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    System.String Result : Public
+  Methods:
+    OnOk(Object, EventArgs): PrivateScope, Public, HideBySig
+    OnCancel(Object, EventArgs): PrivateScope, Public, HideBySig
+Class ProdTrack.MainForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class DemoDialog: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(Int32): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    OnLinkClicked(Object, LinkLabelLinkClickedEventArgs): PrivateScope, Public, HideBySig
+    OnOk(Object, EventArgs): PrivateScope, Public, HideBySig
